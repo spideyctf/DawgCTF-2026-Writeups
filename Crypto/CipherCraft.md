@@ -1,7 +1,7 @@
 # CipherCraft
 
 ## Description
-I got sent a weird world file from some open-source clone of Minetest, along with a readme and a world file, and the obvious question was what secrets were buried inside it. Once I opened the world, it was immediately clear this was not a single-lock challenge. It was a full scavenger hunt spread across a huge map, with each chest giving the next clue.
+I got sent a weird world file from some open-source clone of Minecraft, along with a readme and a world file, and the obvious question was what secrets were buried inside it. Once I opened the world, it was immediately clear this was not a single-lock challenge. It was a full scavenger hunt spread across a huge map, with each chest giving the next clue.
 
 I turned on creative mode pretty early so I could explore without dying and just focus on the puzzle chain. That ended up being the right call, because the whole challenge was really about navigating the world, recognizing the cipher in each stage, and using each answer to reach the next location.
 
