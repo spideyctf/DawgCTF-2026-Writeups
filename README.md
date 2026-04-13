@@ -16,7 +16,7 @@ This repository contains my DawgCTF 2026 writeups from team `mit_cbc`. The write
 - OSINT: `650`
 - Reverse Engineering: `650`
 - Misc: `550`
-- Pwn: `400`
+- fwn: `400`
 
 Most of my time went into protocol analysis and cryptography. Those were easily the most fun parts of the event, and also the most frustrating in the best possible way.
 
