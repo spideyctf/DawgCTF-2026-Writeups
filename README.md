@@ -30,8 +30,8 @@ Big credit to the organizers for putting together such a strong CTF.
 
 ## Categories
 
-- [Crypto](crypto)
-- [FWN](fwn)
+- [Crypto](Crypto)
+- [FWN](FWN)
 - [Misc](Misc)
 - [OSINT](OSINT)
 - [Proto](proto)
@@ -40,13 +40,13 @@ Big credit to the organizers for putting together such a strong CTF.
 ## Contents
 
 ### Crypto
-- [CipherCraft](crypto/CipherCraft.md)
-- [Six Seven](crypto/Six%20Seven.md)
-- [Sussy Friend](crypto/Sussy%20Friend.md)
-- [Vault Breaker](crypto/Vault%20Breaker.md)
+- [CipherCraft](Crypto/CipherCraft.md)
+- [Six Seven](Crypto/Six%20Seven.md)
+- [Sussy Friend](Crypto/Sussy%20Friend.md)
+- [Vault Breaker](Crypto/Vault%20Breaker.md)
 
 ### FWN
-- [TeleLeak](fwn/TeleLeak.md)
+- [TeleLeak](FWN/TeleLeak.md)
 
 ### Misc
 - [Hiding in Plain Sight](Misc/Hiding%20in%20Plain%20Sight.md)
