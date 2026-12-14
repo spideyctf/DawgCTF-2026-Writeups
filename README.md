@@ -53,7 +53,7 @@ Big credit to the organizers for putting together such a strong CTF.
 - [crazy? i was crazy once! they locked me in a](Misc/crazy-i-was-crazy-once.md)
 - [Hazmat](Misc/Hazmat.md)
 - [HAZMAT II](Misc/Hazmat%20II.md)
-- [HAZMAT III](Misc/HAZMAT%20III.md)
+- HAZMAT III
 
 ### OSINT
 - [Andy Martin](OSINT/Andy%20Martin.md)
